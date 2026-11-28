@@ -14,7 +14,7 @@
 		<archetype>
 		</archetype>
 		<background>Sage</background>
-		<level>10</level>
+		<level>11</level>
 		<portrait>
 			<companion>
 			</companion>
@@ -28,7 +28,7 @@
 			<name>Vondal Holderhek</name>
 			<gender>Male</gender>
 			<player-name>Steven</player-name>
-			<experience>72010</experience>
+			<experience>86010</experience>
 			<attacks>
 				<description><![CDATA[]]></description>
 				<attack identifier="77ba559c-7bc5-4aa4-97a6-349a2d782f7e" name="Quarterstaff" range="5 ft" attack="+4 vs AC" damage="1d6+0 bludgeoning" displayed="true" ability="Strength">
@@ -70,7 +70,7 @@
 				<copper>7</copper>
 				<silver>26</silver>
 				<electrum>0</electrum>
-				<gold>168</gold>
+				<gold>788</gold>
 				<platinum>0</platinum>
 				<equipment><![CDATA[]]></equipment>
 				<treasure><![CDATA[- Diamond (worth 50 GP)
@@ -140,7 +140,7 @@ How to obtain hp for the Wizard:
 			<wisdom>10</wisdom>
 			<charisma>10</charisma>
 		</abilities>
-		<elements level-count="10" registered-count="67">
+		<elements level-count="11" registered-count="69">
 			<element type="Option" name="Feats" id="ID_INTERNAL_OPTION_ALLOW_FEATS" />
 			<element type="Option" name="Multiclassing" id="ID_INTERNAL_OPTION_ALLOW_MULTICLASSING">
 				<element type="Grants" name="Multiclass Spellcasting" id="ID_INTERNAL_GRANTS_MULTICLASS_SPELLCASTING" />
@@ -224,6 +224,8 @@ How to obtain hp for the Wizard:
 						<element type="Spell" name="Spellbook (Wizard)" requiredLevel="9" number="2" checksum="277bda81" registered="ID_PHB_SPELL_ANIMATE_OBJECTS" />
 						<element type="Spell" name="Spellbook (Wizard)" requiredLevel="10" number="1" checksum="edba9047" registered="ID_PHB_SPELL_TELEKINESIS" />
 						<element type="Spell" name="Spellbook (Wizard)" requiredLevel="10" number="2" checksum="93c2d8e1" registered="ID_PHB_SPELL_ARCANE_EYE" />
+						<element type="Spell" name="Spellbook (Wizard)" requiredLevel="11" number="1" checksum="4e2cb80b" registered="ID_PHB_SPELL_OTTOS_IRRESISTIBLE_DANCE" />
+						<element type="Spell" name="Spellbook (Wizard)" requiredLevel="11" number="2" checksum="3054f0ad" registered="" />
 						<element type="Grants" name="Ritual Casting" id="ID_INTERNAL_RITUAL_CASTING" />
 						<element type="Proficiency" name="Spellcasting Focus Group (Arcane Focus)" id="ID_INTERNAL_PROFICIENCY_SPELLFOCUS_GROUP_ARCANE_FOCUS" />
 					</element>
@@ -277,6 +279,7 @@ How to obtain hp for the Wizard:
 			<element type="Level" name="8" id="ID_LEVEL_8" />
 			<element type="Level" name="9" id="ID_LEVEL_9" />
 			<element type="Level" name="10" id="ID_LEVEL_10" />
+			<element type="Level" name="11" id="ID_LEVEL_11" />
 			<element type="Item" name="Additional Spell, Identify" id="ID_PHB_INTERNAL_ITEM__SPELL_PROXY_SPELL_IDENTIFY">
 				<element type="Spell" name="Identify" id="ID_PHB_SPELL_IDENTIFY" />
 			</element>
@@ -486,22 +489,6 @@ How to obtain hp for the Wizard:
 					</notes>
 				</details>
 			</item>
-			<item identifier="051f1a7b-4d32-4f65-b321-328350bb2bd4" name="Spell Scroll, Chain Lightning" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_CHAIN_LIGHTNING">
-				<details card="true">
-					<name>
-					</name>
-					<notes>
-					</notes>
-				</details>
-			</item>
-			<item identifier="69a693da-0c69-46c9-81af-2d88129fda08" name="Spell Scroll, Plane Shift" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_PLANE_SHIFT">
-				<details card="true">
-					<name>
-					</name>
-					<notes>
-					</notes>
-				</details>
-			</item>
 			<item identifier="62cca14f-319b-48ab-b9a8-6eb223b62196" name="Quarterstaff" id="ID_WOTC_PHB_WEAPON_QUARTERSTAFF" sidebar="true">
 				<equipped location="Primary Hand">true</equipped>
 				<attunement>true</attunement>
@@ -515,23 +502,7 @@ How to obtain hp for the Wizard:
 					</notes>
 				</details>
 			</item>
-			<item identifier="2e1d51b3-b2d3-49dc-9e81-9b7e08ae7387" name="Spell Scroll, Water Breathing" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_WATER_BREATHING">
-				<details card="true">
-					<name>
-					</name>
-					<notes>
-					</notes>
-				</details>
-			</item>
 			<item identifier="b733aea6-f63c-47f6-a010-3f9a6b6a4724" name="Spell Scroll, Dispel Magic" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_DISPEL_MAGIC">
-				<details card="true">
-					<name>
-					</name>
-					<notes>
-					</notes>
-				</details>
-			</item>
-			<item identifier="97ea0b4e-792c-40a0-ad93-2da4fd1f1b1c" name="Spell Scroll, Lightning Bolt" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_LIGHTNING_BOLT">
 				<details card="true">
 					<name>
 					</name>
@@ -584,7 +555,23 @@ How to obtain hp for the Wizard:
 					</notes>
 				</details>
 			</item>
-			<item identifier="4833098d-e5bb-49dd-9bf6-4b063d85f15a" name="Spell Scroll, Control Water" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_CONTROL_WATER">
+			<item identifier="d1ea992c-4fe3-417f-86d4-dad0e23ff9ab" name="Potion of Superior Healing" id="ID_WOTC_DMG_MAGIC_ITEM_POTION_OF_SUPERIOR_HEALING">
+				<details card="true">
+					<name>
+					</name>
+					<notes>
+					</notes>
+				</details>
+			</item>
+			<item identifier="8de7aa8f-0142-4232-8fd9-541ae68504e4" name="Spell Scroll, Forcecage" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_FORCECAGE">
+				<details card="true">
+					<name>
+					</name>
+					<notes>
+					</notes>
+				</details>
+			</item>
+			<item identifier="f04938dd-79bf-4d3f-8c81-ed0c1daf5504" name="Spell Scroll, Teleport" id="ID_INTERNAL_MAGIC_ITEM_SPELL_SCROLL_TELEPORT">
 				<details card="true">
 					<name>
 					</name>
@@ -593,7 +580,7 @@ How to obtain hp for the Wizard:
 				</details>
 			</item>
 		</equipment>
-		<sum element-count="126">
+		<sum element-count="128">
 			<element type="Option" id="ID_INTERNAL_OPTION_ALLOW_FEATS" />
 			<element type="Option" id="ID_INTERNAL_OPTION_ALLOW_MULTICLASSING" />
 			<element type="Grants" id="ID_INTERNAL_GRANTS_MULTICLASS_SPELLCASTING" />
@@ -698,6 +685,8 @@ How to obtain hp for the Wizard:
 			<element type="Language" id="ID_LANGUAGE_ELVISH" />
 			<element type="Item" id="ID_PHB_INTERNAL_ITEM__SPELL_PROXY_SPELL_DIMENSION_DOOR" />
 			<element type="Spell" id="ID_PHB_SPELL_DIMENSION_DOOR" />
+			<element type="Level" id="ID_LEVEL_11" />
+			<element type="Spell" id="ID_PHB_SPELL_OTTOS_IRRESISTIBLE_DANCE" />
 			<element type="Class" id="ID_WOTC_PHB_CLASS_WIZARD" />
 			<element type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_DAGGER" />
 			<element type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_DART" />
@@ -723,7 +712,7 @@ How to obtain hp for the Wizard:
 		</sum>
 		<magic>
 			<spellcasting name="Wizard" ability="Intelligence" attack="8" dc="16" source="ID_WOTC_PHB_CLASS_FEATURE_WIZARD_SPELLCASTING_WIZARD">
-				<slots s1="4" s2="3" s3="3" s4="3" s5="2" s6="0" s7="0" s8="0" s9="0" />
+				<slots s1="4" s2="3" s3="3" s4="3" s5="2" s6="1" s7="0" s8="0" s9="0" />
 				<cantrips>
 					<spell name="Chill Touch" level="0" id="ID_PHB_SPELL_CHILL_TOUCH" />
 					<spell name="Mage Hand" level="0" id="ID_PHB_SPELL_MAGE_HAND" />
@@ -756,6 +745,7 @@ How to obtain hp for the Wizard:
 					<spell name="Phantasmal Killer" level="4" id="ID_PHB_SPELL_PHANTASMAL_KILLER" always-prepared="true" known="true" />
 					<spell name="Sickening Radiance" level="4" id="ID_XGTE_SPELL_SICKENING_RADIANCE" always-prepared="true" known="true" />
 					<spell name="Animate Objects" level="5" id="ID_PHB_SPELL_ANIMATE_OBJECTS" always-prepared="true" known="true" />
+					<spell name="Otto’s Irresistible Dance" level="6" id="ID_PHB_SPELL_OTTOS_IRRESISTIBLE_DANCE" always-prepared="true" known="true" />
 				</spells>
 			</spellcasting>
 			<additional>

@@ -3,17 +3,17 @@ tags:
   - downtime
 ---
 ### Nachricht an DM
-#### Tag 1 (Kampagnentag 351)  
+#### Tag 1 (Kampagnentag 351)
 [[Vondal Holderhek|Vondal]] verlässt die [[Tresendar Manor - Gasthaus zum goldenen Elch|Taverne]] und bleibt auf der Straße stehen, Hände hinter dem Rücken. Er sagt nichts, sondern schaut. Dann geht er langsam los. Er zählt Wachen sowie Karren und merkt sich, wer ihn ansieht und wer wegsieht.
-#### Tag 2 (Kampagnentag 352)  
+#### Tag 2 (Kampagnentag 352)
 Er fragt den Schmied, ob mehr Reisende Werkzeug und Hufeisen brauchen. Er fragt einen Händler, ob er Ware aus weiter Entfernung bekommt und ob die Preise gestiegen sind.
-#### Tag 3 (Kampagnentag 353)  
+#### Tag 3 (Kampagnentag 353)
 [[Vondal Holderhek|Vondal]] hört genau hin, wenn die Leute über Veränderung reden, und merkt sich, ob sie dabei zufrieden klingen oder murren.
-#### Tag 4 (Kampagnentag 354)  
+#### Tag 4 (Kampagnentag 354)
 [[Vondal Holderhek|Vondal]] setzt sich mit seinem Buch in die [[Tresendar Manor - Gasthaus zum goldenen Elch|Taverne]] und schreibt auf, was er in den letzten Tagen gesehen und gehört hat. Er listet alle Gebäude auf, die für das Leben der Stadt wichtig sind, etwa Schmiede, Rathaus, Kaserne, Händler und Bibliothek, und notiert zu jedem, was sich verändert hat. Fehlt eines davon, schreibt er auch das auf. Dann vergleicht er seine Beobachtungen mit dem, was die Leute gesagt haben, und zieht eine vorsichtige Bilanz, wie sich die [[Tresendar Manor - Gasthaus zum goldenen Elch|Taverne]] auf die Stadt ausgewirkt hat.
 ### Antwort vom DM
-#### Tag 1 – Kampagnentag 351  
-Die Straßen von Phandalin   
+#### Tag 1 – Kampagnentag 351
+Die Straßen von Phandalin
 [[Vondal Holderhek|Vondal]] verlässt das [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]] am frühen Morgen.
 [[Phandalin Downtime]] ist geschäftiger, als es noch vor einigen Monaten war. Besonders die Hauptstraße wirkt belebt. Handwerker tragen Material, Händler verladen Waren und gelegentlich kommen Reisende aus Richtung [[Neverwinter]].  
   
@@ -26,7 +26,7 @@ Die Straßen von Phandalin
 [[Vondal Holderhek|Vondal]] bemerkt außerdem, dass ihn viele Einwohner inzwischen erkennen. Die meisten grüßen freundlich oder nicken respektvoll. Einige Händler beobachten ihn interessiert.   
 Vor der Bergarbeiterbörse bemerkt er [[Die Schriften des Vondal - Eine Enzyklopädie der Reiche#Halia Thornton]]. Sie sieht kurz von einem Gespräch auf und verfolgt ihn mit ihrem Blick, bevor sie sich wieder ihrem Geschäft widmet. 
 Auffällig ist, dass das [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]] deutlich mehr Betrieb erzeugt als die umliegenden Wohnhäuser. Während anderswo am Abend Ruhe einkehrt, brennen dort noch lange Lichter.  
-#### Tag 2 – Kampagnentag 352 
+#### Tag 2 – Kampagnentag 352
 Gespräche mit Handwerkern und Händlern  
 Der Schmied wischt sich den Schweiß von der Stirn, als [[Vondal Holderhek|Vondal]] ihn auf die Nachfrage anspricht.
 „Mehr Arbeit? Allerdings. Vor allem Pferdebeschläge, Wagenachsen und Reparaturen. Früher kamen die meisten Aufträge von den Bergleuten. Jetzt halten hier auch Händler, die früher einfach weitergefahren wären.“

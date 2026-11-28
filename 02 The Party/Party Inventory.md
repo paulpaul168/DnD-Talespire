@@ -10,7 +10,7 @@
 ## Gemeinschaftskonto
 | Copper | Silver | Electron | Gold  | Platin |
 | ------ | ------ | -------- | ----- | ------ |
-| 2      | 317    | 20       | 4050  | 0      |
+| 2      | 32317  | 20       | 22500 | 850    |
 | 10->S  | 10->G  | 5->G     | 10->P |        |
 
 ---
@@ -64,6 +64,10 @@
 - 1x Granat Edelstein (5 GP)
 - 1x seltene Arkanekomponenten (800 GP)
 - 1x verschlossene Metallkassette
+- Gestohlener Königlicher Schmuck (4500 GP)
+- Goldene Kunstgegenstände (2800 GP)
+- Schuldschein von einem Händler aus [[Waterdeep]] aus 15000 GP
+- Eine Karte auf der ein Ort mit einem X markiert ist
 
 ---
 ## Gemstones
@@ -72,6 +76,9 @@
 - 7x Beutel mit Edelsteinen (à 100 GP)
 - 6x geschliffene Aquamarine (à 100 GP)
 - 7x Edelsteine (à 50 GP)
+- 6x Rubine (à 1000 GP)
+- 3x Saphire (à 500 GP)
+- 2x große Diamanten (à 2500 GP)
 ---
 
 ## Zutaten
