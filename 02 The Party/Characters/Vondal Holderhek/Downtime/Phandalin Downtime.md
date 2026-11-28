@@ -470,7 +470,7 @@ Seine Schlussfolgerungen
 - Die Gefahr ist weiterhin vorhanden: Vondal konnte über mehrere Wochen hinweg glaubwürdige Berichte über Überfälle sammeln. Allerdings fehlen ihm ausreichende Informationen, um genau zu berechnen, wie stark diese Vorfälle die Warenpreise beeinflussen.
 - Phandalin besitzt wirtschaftliches Potenzial. Die Stadt zieht Reisende an, verfügt über Bergbau, Landwirtschaft, Handwerk und Handelsverbindungen. Was ihr fehlt, sind vor allem verlässliche öffentliche Einrichtungen und eine bessere Organisation.
 
-Abschließende Notiz – Kampagnentag 410
+**Abschließende Notiz – Kampagnentag 410**
 Am Abend sitzt Vondal im Gasthaus zum Goldenen Elch. Vor ihm liegen seine Aufzeichnungen aus sechzig Tagen.
 
 Er hat die Preise wichtiger Güter untersucht, Handelswege und Sicherheitsrisiken verglichen, die einflussreichsten Personen Phandalins beobachtet und erste wirtschaftliche Kontakte geknüpft.
@@ -488,3 +488,17 @@ Sein Buch enthält nun Informationen über:
 
 Phandalin hat sich während dieser sechzig Tage nicht grundlegend verändert. Aber Vondal versteht die Stadt nun wesentlich besser. Und er hat festgestellt, dass es durchaus Möglichkeiten gibt, ihre Entwicklung zu beeinflussen – sofern jemand bereit ist, Zeit, Gold und Mühe zu investieren.
 **Am Ende des sechzigsten Tages schließt Vondal sein Buch. Seine Beobachtungen sind abgeschlossen. Was er mit diesem Wissen anfängt, steht noch nicht fest.**
+
+---
+
+### Option von Tag 34 – Kampagnentag 384
+#### Nachricht an DM
+Vondal entscheidet sich für Option 1, den Nebenraum bei Barthen.
+#### Antwort vom DM
+Barthen freut sich, dass Vondal den Nebenraum tatsächlich für den Unterricht nutzen möchte.
+„Vier Goldstücke im Monat, wie besprochen. Der Raum ist trocken, und solange ihr keinen allzu großen Lärm macht, stört ihr mein Geschäft nicht.“
+Ein örtlicher Schreiner bietet Vondal einfache Tische, Hocker und Regale an. Gemeinsam mit Schreibmaterialien und Schiefertafeln kostet die vollständige Einrichtung 20 Goldmünzen.
+Mit der ersten Monatsmiete zahlt Vondal insgesamt 24 GM.
+Der Raum bietet anschließend Platz für etwa 8–10 Schüler und eine kleine Sammlung von Büchern.
+Barthen überreicht ihm den Schlüssel.
+„Na dann, Meister Vondal. Mal sehen, ob ihr den Leuten hier tatsächlich etwas beibringen könnt.“
