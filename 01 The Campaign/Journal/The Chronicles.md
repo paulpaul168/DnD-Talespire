@@ -54,3 +54,39 @@ T**ag 232: Eiserner Tod**
 
 **Tag 308: Mission: Zerstörung von Ironslag**
 **Überblick:** [[König Morinn]] entlohnt die Gruppe mit 4 Elite-Söldnern und für jeden Charakter einen magischen Gegenstand.
+
+**Tag 312: Audienz im [[Hof des Sturmkönigs]]**
+**Überblick:** Die Gruppe reist mit der [[Magische Muschel|magischen Muschel]] zum [[Hof des Sturmkönigs]]. [[Prinzessin Srissa]] übergibt ihr die [[Münze]], die bei der Leiche von [[Königin Neri]] gefunden wurde.
+
+**Tag 314: Warnung vor [[Imrid]]**
+**Überblick:** Die Gruppe warnt [[Prinzessin Srissa]], dass [[Imrid]] ein blauer Drache ist und [[Harshnag]] getötet hat. Die Prinzessin zweifelt daran.
+
+**Tag 321: Das Sturmglas**
+**Überblick:** Kultisten fordern im [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]] ein Artefakt. Im Kampf sterben 2 der 4 Elite-Söldner, danach wird ein Teil der Gruppe in den Turm des Sturmglases gezogen.
+
+**Tag 321: Pakt mit dem Sturmgeist**
+**Überblick:** Die Gruppe will den Sturmgeist befreien, statt ihn zu töten. [[Vondal Holderhek|Vondal]] geht einen Pakt mit ihm ein.
+
+**Tag 339: Die [[Grand Dame]]**
+**Überblick:** Die Gruppe findet in [[Yartar]] heraus, dass die [[Münze]] ein Chip des Casinoschiffs [[Grand Dame]] ist. Der Betreiber ist [[Lord Dryland]].
+
+**Tag 342: [[Lord Dryland]] stirbt**
+**Überblick:** Die Gruppe entführt [[Lord Dryland]]. Er gesteht, zur Kraken Society zu gehören und dass [[König Hekaton]] auf der [[Morkoth]] in der [[Track less Sea]] festgehalten wird. Kurz darauf stirbt er.
+
+**Tag 343: Mission: Rettung von [[König Hekaton]]**
+**Überblick:** [[Prinzessin Srissa]] bittet die Gruppe, ihren Vater zu retten.
+
+**Tag 359-411: Suche nach der [[Morkoth]]**
+**Überblick:** Die Gruppe sucht mit dem [[Luftschiff]] erfolglos nach der [[Morkoth]], da diese vor magischer Ortung geschützt ist. An Tag 411 erfährt sie, dass sie im Nordwesten suchen muss.
+
+**Tag 411: [[Research Station Talaris|Forschungsstation Talaris]]**
+**Überblick:** Die Gruppe schließt mit Magister Waldares einen gefährlichen Riss und erhält einen Schlüssel für das Portalsystem.
+
+**Tag 414: Begegnung mit Tharvaxion**
+**Überblick:** Die Gruppe trifft auf den Bronzedrachen Tharvaxion. Er bewacht die Gewässer und begrüßt die Wiederherstellung der Ordnung.
+
+**Tag 431: [[Sindrir Gerrick|Gremlin]] stirbt**
+**Überblick:** Piraten unter Kapitän Schwarzzahn greifen das [[Luftschiff]] an. [[Sindrir Gerrick|Gremlin]] wird durch Disintegrate getötet und kann nur mit Wish oder True Resurrection zurückgeholt werden.
+
+**Tag 431: Sieg über die Piraten und die Ankunft von [[Alden Evenwood]]**
+**Überblick:** Die Gruppe besiegt die Piraten, erobert ihr Luftschiff und befreit [[Alden Evenwood|Alden]] aus der Gefangenschaft.
