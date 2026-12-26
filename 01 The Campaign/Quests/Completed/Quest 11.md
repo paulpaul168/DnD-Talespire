@@ -15,3 +15,6 @@ Wir reisen von [[Mirabar]] aus zum [[Eye of the All-father|Auge des Allvaters]].
 
 Wir reisen über den folgenden Weg nach [[Mirabar]]:
 [[Silverymoon]] -> [[Everlund]] -> [[Calling Horns]] -> [[Yartar]] -> [[Dreiebersdorf]] -> [[Longsaddle]] -> [[Xantharl's Keep]] -> [[Mirabar]]
+
+Abgeschlossen:
+Das [[Eye of the All-father|Auge des Allvaters]] wurde an Tag 237 ([[250928]]) befragt.

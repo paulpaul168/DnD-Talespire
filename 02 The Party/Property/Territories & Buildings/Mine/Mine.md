@@ -21,4 +21,5 @@ a
 - Die Mine generiert zwischen 300 GP und 1500 GP pro Monat (30 Tage)
 - Die Produktion hat an Tag 124 begonnen
 - Wir haben an Tag 260 5552 GP abgeholt
-- Wir schulden 5000 GP an die Felssucher Brüder, sie behalten den Gewinn der Mine ein bis die Schulden abgezahlt worden sind
+- Die Schulden von 5000 GP bei den Felssucher Brüdern sind abbezahlt (Tag 320/321, [[260514]])
+- Wir haben an Tag 350 1064 GP erhalten

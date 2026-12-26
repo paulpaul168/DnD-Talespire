@@ -2,3 +2,10 @@
 tags:
   - vehicle
 ---
+- Maximale HP: 300
+- 116 HP am Ende von Session [[261025]] (Tag 431)
+- Der Auftrieb kommt von einem Feuerelementar in einem Ofen
+- Wurde in [[Leilon]] mit Teer abgedichtet, damit es schwimmen kann ([[260927]])
+- [[Sindrir Gerrick|Gremlin]] hat an Tag 424 einen Blitzableiter gebaut
+- Die Balliste (Reichweite 200/800) wurde an Tag 431 zu einer Harpune umgebaut
+- Soll bei [[Ormrik]] repariert werden

@@ -1,0 +1,12 @@
+---
+tags:
+  - vehicle
+---
+- Luftschiff der Piraten von Kapitän [[Schwarzzahn]]
+- An Tag 431 von uns erobert ([[261128]])
+- Schwarze Segel, Flagge mit grinsendem Totenkopf
+- Mehrere Ballisten am Bug
+- Der Mast ist durch den Aufprall auf eine Wall of Force beschädigt ([[261025]])
+- An Bord wurden 200 Proviant, ein Schatzraum, eine Karte mit einem X und ein Schuldschein über 15000 GP gefunden
+- [[Alden Evenwood|Alden]] wurde hier gefangen gehalten
+- Soll bei [[Ormrik]] repariert werden

@@ -8,3 +8,5 @@ tags:
 	- Nichts offizielles
 - [[Sandyse Thunderquill]] vermutet:
 	- Es könnte in [[Yartar]] sein
+- Ist ein Chip vom Casinoschiff [[Grand Dame]] in [[Yartar]] (Tag 339, [[260815]])
+- [[Desmond]] hat sie an Tag 339 beim Glücksspiel verloren
