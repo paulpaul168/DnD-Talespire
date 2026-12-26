@@ -1,7 +1,7 @@
 ---
 tags:
   - spell
-  - spell/3r_level
+  - spell/3rd_level
 ---
 
 |               |                         |

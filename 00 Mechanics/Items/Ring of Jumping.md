@@ -1,7 +1,7 @@
 ---
 tags:
   - item
-  - item/uncommen
+  - item/uncommon
 ---
 ![[Ring of Jumping.jpg|200]]
 

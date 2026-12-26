@@ -35,7 +35,7 @@
 ---
 ## Quest items
 - [Empfehlungsschreiben](Quest%207.md) 
-- [Giant Slayer](Giantslayer.md)
+- [[Giant Slayer]]
 - 2 goldene Löwenfigurinen welche wenn aktiviert Goldene Löwen beschwören (6h - einmal alle 7 Tage)
 - Leicht verbrannte Karte von [[Ironslag]]
 

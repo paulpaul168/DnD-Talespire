@@ -1,3 +1,7 @@
+---
+tags:
+  - vehicle
+---
 
 - Schiff in der [[Track less Sea]]
 - [[König Hekaton]] wird hier festgehalten, laut [[Lord Dryland]] ([[260815]])

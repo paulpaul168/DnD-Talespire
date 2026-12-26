@@ -2,3 +2,10 @@
 tags:
   - city
 ---
+- Hafenstadt, 2 Tage mit dem [[Luftschiff]] von [[Phandalin]] entfernt
+- Von Tag 352 bis Tag 359 waren wir hier ([[260927]])
+	- Fernrohr für 1000 GP und Sextant für 200 GP gekauft
+	- [[Segelboot]] für 50 GP gekauft
+	- [[Luftschiff]] mit Teer abgedichtet
+- Ein alter Seemann hat [[Sindrir Gerrick|Gremlin]] in einer Taverne den Sextanten erklärt
+- Ein Hafenmitarbeiter hat das [[Luftschiff]] und das [[Segelboot]] auf Mängel geprüft

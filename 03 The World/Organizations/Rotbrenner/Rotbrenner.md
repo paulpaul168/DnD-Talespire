@@ -10,11 +10,11 @@ tags:
 Söldnertruppe
 
 **Headquarters**
-Ansässig in der [[Tresendar Manor - Gasthaus zum goldenen Elch]] in [[03 The World/Cities/Phandalin/Phandalin]]
+Ansässig in der [[Tresendar Manor - Gasthaus zum goldenen Elch]] in [[Phandalin]]
 Lokaler Einfluss
 
 **Goals & Motivations**
-Unruhe stiften im Auftrag der Schwarzen Spinne in [[03 The World/Cities/Phandalin/Phandalin]]
+Unruhe stiften im Auftrag der Schwarzen Spinne in [[Phandalin]]
 
 **Known Members**
 - [[Iarno]] ist der Anführer

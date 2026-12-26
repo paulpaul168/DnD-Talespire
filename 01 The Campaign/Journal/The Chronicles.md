@@ -1,5 +1,5 @@
 **Tag 110: Die Ankunft von [[Simus]]** 
-**Überblick:** Die Gruppe traf in [[03 The World/Cities/Phandalin/Phandalin]] auf [[Simus]].
+**Überblick:** Die Gruppe traf in [[Phandalin]] auf [[Simus]].
 
 **Tag 133: Angriff auf [[Dreiebersdorf]]**
 **Überblick:** [[Dreiebersdorf]] wird angegriffen.
@@ -31,7 +31,7 @@
 **Tag 194: Magischer Wagen**
 **Überblick:** Die Gruppe kauft einen magischen Wagen bei [[Ormrik]].
 
-T**ag 232: Eiserner Tod**
+**Tag 232: Eiserner Tod**
 **Überblick:** Die Gruppe erfährt, dass es einen Eisernen Tod in zumindest [[Mirabar]] gibt, wodurch die dort wohnenden Zwerge sehr mistrauisch sind.
 
 **Tag 236: Erreichen des [[Eye of the All-father|Auge des Allvaters]]**
@@ -40,10 +40,10 @@ T**ag 232: Eiserner Tod**
 **Tag 237: Mission: [[Magische Muschel]]**
 **Überblick:** Die Gruppe findet heraus, dass sie als nächstes eine [[Magische Muschel]] finden muss. Davor muss sie aber eine [[Uthgardt]] Reliquie dem [[Orakel]] überreichen.
 
-**Tag 247: [[Uthgardt]] Reliquie Übetgabe**
+**Tag 247: [[Uthgardt]] Reliquie Übergabe**
 **Überblick:** Die Gruppe gibt dem [[Eye of the All-father|Auge des Allvaters]] die Reliquie. Kurz darauf tötet [[Imrid]] [[Harshnag]].
 
-**Tag 260-282: Ausbau der [[Tresendar Manor - Gasthaus zum goldenen Elch|Tresendar Manor]] in da [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]]**
+**Tag 260-282: Ausbau der [[Tresendar Manor - Gasthaus zum goldenen Elch|Tresendar Manor]] in das [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]]**
 **Überblick:** [[Tresendar Manor - Gasthaus zum goldenen Elch|Tresendar Manor]] wird in das [[Tresendar Manor - Gasthaus zum goldenen Elch|Gasthaus zum goldenen Elch]] ausgebaut.
 
 **Tag 306: [[Herzog Zalto]] stirbt**
@@ -52,7 +52,7 @@ T**ag 232: Eiserner Tod**
 **Tag 306: Fund der [[Magische Muschel]]**
 **Überblick:** Die Gruppe findet die [[Magische Muschel]].
 
-**Tag 308: Mission: Zerstörung von Ironslag**
+**Tag 308: Mission abgeschlossen: Zerstörung von Ironslag**
 **Überblick:** [[König Morinn]] entlohnt die Gruppe mit 4 Elite-Söldnern und für jeden Charakter einen magischen Gegenstand.
 
 **Tag 312: Audienz im [[Hof des Sturmkönigs]]**

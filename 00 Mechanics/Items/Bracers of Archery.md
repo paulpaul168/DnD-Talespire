@@ -1,7 +1,7 @@
 ---
 tags:
   - item
-  - item/uncommen
+  - item/uncommon
 ---
 ![[Bracers of Archery.jpeg|250]]
 

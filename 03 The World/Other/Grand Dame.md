@@ -1,3 +1,7 @@
+---
+tags:
+  - vehicle
+---
 - Casinoschiff in [[Yartar]]
 - Gehört [[Lord Dryland]]
 - Eintritt 1 GP pro Person, Waffen und Rüstung sind verboten

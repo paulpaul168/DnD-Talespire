@@ -1,7 +1,7 @@
 ---
 tags:
   - item
-  - item/uncommen
+  - item/uncommon
 ---
 ![[Bag of Holding.jpeg|250]]
 

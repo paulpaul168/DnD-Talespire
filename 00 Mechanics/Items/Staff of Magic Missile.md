@@ -1,7 +1,7 @@
 ---
 tags:
   - item
-  - item/uncommen
+  - item/uncommon
 aliases:
   - Wand of Magic Missiles
 ---

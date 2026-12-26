@@ -21,8 +21,8 @@ tags:
 ---
 
 Speziall Gegenstände:
-- [Bracers of Archery](Equipment.md#Bracers%20of%20Archery) 
-- [Staff of Magic Missile](Equipment.md#Staff%20of%20Magic%20Missile) 
+- [[Bracers of Archery]] 
+- [[Staff of Magic Missile]] 
 
 Schriftrollen
 - 1x Nebel

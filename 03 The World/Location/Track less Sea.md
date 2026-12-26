@@ -1,3 +1,7 @@
+---
+tags:
+  - location
+---
 - Ist im Südwesten der Karten
 - Westlich von [[Myratma]]
 - Um ein Vielfaches größer als gedacht

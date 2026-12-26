@@ -23,7 +23,7 @@ aliases:
 ---
 
 Speziall Gegenstände:
-- [Ring of Jumping](Equipment.md#Ring%20of%20Jumping)
+- [[Ring of Jumping]]
 
 Schriftrollen:
 - 1x Lightning Bolt

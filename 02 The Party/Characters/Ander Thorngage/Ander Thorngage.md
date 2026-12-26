@@ -23,5 +23,5 @@ aliases:
 ---
 
 Seziall Gegenstände:
- - [Staff of Charming](Equipment.md#Staff%20of%20Charming) 
-- [Weapon of Warning](Equipment.md#Weapon%20of%20Warning) 
+ - [[Staff of Charming]] 
+- [[Weapon of Warning]] 
